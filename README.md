@@ -121,12 +121,13 @@ system-sim/
 ├── metrics/
 │   └── plot_results.py
 ├── experiments/
-├── README.md
-├── run.py
-└── results_summary.
 ├── results/
-│   ├── *.csv
+│   ├── results_summary.csv
+│   ├── results_arrival_experiment.csv
 │   └── *.png
+├── README.md
+└── run.py
+```
 
 ## Quick Start
 
@@ -134,4 +135,5 @@ Clone the repository and run:
 
 ```bash
 python run.py
+
 ```
