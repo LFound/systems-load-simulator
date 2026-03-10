@@ -1,10 +1,10 @@
 # Systems Load & Scheduling Simulator
 
-A discrete-time simulation framework for studying how queue buildup, latency, throughput, and scheduling behavior change under varying system load and worker capacity.
+A discrete-time simulation framework for studying how queue buildup, latency, throughput and scheduling behaviour change under varying system load and worker capacity.
 
 ## Overview
 
-This project models a simplified compute system in which jobs arrive over time, wait in a queue, and are processed by a limited number of workers.
+This project models a simplified compute system in which jobs arrive over time, wait in a queue and are processed by a limited number of workers.
 
 The simulator is designed to explore questions such as:
 
@@ -13,7 +13,7 @@ The simulator is designed to explore questions such as:
 - What tradeoffs appear under different scheduling policies?
 - When does a system begin to saturate?
 
-Rather than relying on real infrastructure, this project provides a lightweight experimental environment for studying system behavior under controlled conditions.
+Rather than relying on real infrastructure, this project provides a lightweight experimental environment for studying system behaviour under controlled conditions.
 
 ## What the Simulator Models
 
@@ -46,7 +46,7 @@ The simulator currently includes:
 - Configurable queue policy
 - CSV experiment output
 - Matplotlib-based result plotting
-- Queue-over-time visualization
+- Queue-over-time visualisation
 - Comparative experiment summaries
 
 ## Example Findings
@@ -61,7 +61,7 @@ Example result pattern:
 - 2 workers: much lower latency, reduced queueing
 - 4 workers: very low queue depth and near-minimal latency
 
-This demonstrated the relationship between worker capacity, queue pressure, and response quality.
+This demonstrated the relationship between worker capacity, queue pressure and response quality.
 
 ### 2. Higher load drives saturation behavior
 
@@ -108,6 +108,8 @@ The project can generate:
 
 ### Max Latency by Scheduling Policy
 ![Policy Max Latency](results/policy_max_latency.png)
+
+## Project Structure
 
 ## Project Structure
 
