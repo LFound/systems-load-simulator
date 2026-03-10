@@ -1,0 +1,4 @@
+workers,jobs_created,jobs_processed,max_queue_depth,total_simulated_time,average_latency,max_latency,throughput
+1,100,100,54,307,88.82,172,0.3257328990228013
+2,100,100,15,156,14.77,24,0.6410256410256411
+4,100,100,1,138,3.08,5,0.7246376811594203
